@@ -1,0 +1,98 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+
+h2 {
+  margin-top: 30px;
+}
+
+
+.table-container, .form-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+
+button, a.btn {
+  background: linear-gradient(135deg, #00b894, #019870);
+  color: #fff;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover, a.btn:hover {
+  transform: scale(1.05);
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+th {
+  background: rgba(0,0,0,0.3);
+}
+tr:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+
+.edit-btn {
+  background: #0984e3;
+  padding: 5px 10px;
+  border-radius: 6px;
+  color: #fff;
+  text-decoration: none;
+}
+
+
+.delete-btn {
+  background: #d63031;
+  padding: 5px 10px;
+  border-radius: 6px;
+  color: #fff;
+  text-decoration: none;
+}
+
+
+td.description {
+  max-width: 200px;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+
+
+
+
